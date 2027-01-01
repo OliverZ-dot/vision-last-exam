@@ -1,0 +1,4 @@
+The source observations are NOAA data disseminated through the NOAA Open Data Dissemination program. They have been cropped, reordered or repackaged for research. This is an independent exercise. No agency endorsement or operational use is implied. NOAA GOES-16, ABI L2 Cloud and Moisture Imagery, CONUS, 0.47 micrometres, https://registry.opendata.aws/noaa-goes/ . Images cropped, binned, masked and reduced to a difference of log brightness ranges across two events, and rotated. Solar eclipse path predictions by Fred Espenak, NASA Goddard Space Flight Center. Numerical central-line positions projected to the ABI grid.
+https://eclipse.gsfc.nasa.gov/SEpath/SEpath2001/SE2023Oct14Apath.html
+https://eclipse.gsfc.nasa.gov/SEpath/SEpath2001/SE2024Apr08Tpath.html
+See authoring/sources.json for precise file identifiers and SHA-256 digests.
