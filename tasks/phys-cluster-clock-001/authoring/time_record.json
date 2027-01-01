@@ -1,0 +1,25 @@
+{
+  "first_time": 1596.7864242603134,
+  "time_reference": "TDB minus JD 2457000",
+  "row_indices_zero_based": [
+    705,
+    762,
+    839,
+    1206
+  ],
+  "time": [
+    1612.5780547778481,
+    1613.7655384534946,
+    1615.369681872601,
+    1623.0153627900181
+  ],
+  "quality": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "maximum_grid_error_slots": 0.012100660747819347,
+  "flux_sha256": "57875ebb859082cfae18624cdca354a808f30c3ec80bd0629ffb1db0439226dc",
+  "time_sha256": "0105e5ad85cd93c7ac0e2b470e96aced6b87a7df9f4baff030ce2a9f4a5a33fc"
+}
