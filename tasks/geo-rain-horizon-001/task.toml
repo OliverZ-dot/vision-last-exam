@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/geo-rain-horizon-001"
+version = "1.0.0"
+description = "Locate a weather radar from distance-free directional phase histograms"
+keywords = ["rain", "compass", "inverse problem"]
+
+[metadata]
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+audio_removed = true
+face_policy = "strict_zero_face"
+image_count = 2
+image_resolution = "600x2880, 180x2880"
+source_platform = "NOAA NEXRAD Level II via Unidata"
+source_id = "2013-05-20 20:02 through 20:59 UTC KTLX and KFDR"
+source_license = "NOAA Open Data / Public Domain"
+reward_rule = "Within 9 km Euclidean distance and 5 circular half-degree steps, with the correct sign."
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+build_timeout_sec = 1800
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120

@@ -1,0 +1,34 @@
+{
+  "KFDR20130520_200711_V06.gz": {
+    "sha256": "02cf3e37b334ddc9e08ac226dcc3f883d2f140a4d289bee159d64a44a2d095b7",
+    "url": "https://unidata-nexrad-level2.s3.amazonaws.com/2013/05/20/KFDR/KFDR20130520_200711_V06.gz"
+  },
+  "KFDR20130520_202002_V06.gz": {
+    "sha256": "fb506cbe2b8690959f45fee5357fec77c232b4bd572ebbb813b4b93c4d2c2ecd",
+    "url": "https://unidata-nexrad-level2.s3.amazonaws.com/2013/05/20/KFDR/KFDR20130520_202002_V06.gz"
+  },
+  "KFDR20130520_203703_V06.gz": {
+    "sha256": "3b0da31502e312f6c3c101a502f1851ea01c41e9a76282acee77667b8468529b",
+    "url": "https://unidata-nexrad-level2.s3.amazonaws.com/2013/05/20/KFDR/KFDR20130520_203703_V06.gz"
+  },
+  "KFDR20130520_205407_V06.gz": {
+    "sha256": "fa232b663e8a24d473a3d113049b1c99c339d75192846f162e29b8d29514db7e",
+    "url": "https://unidata-nexrad-level2.s3.amazonaws.com/2013/05/20/KFDR/KFDR20130520_205407_V06.gz"
+  },
+  "KTLX20130520_200811_V06.gz": {
+    "sha256": "a052275e8e58e5d8eeecd3ab2d0676fe9def0fe8c06d5428b8e0c84e30f9db2f",
+    "url": "https://unidata-nexrad-level2.s3.amazonaws.com/2013/05/20/KTLX/KTLX20130520_200811_V06.gz"
+  },
+  "KTLX20130520_202058_V06.gz": {
+    "sha256": "ac6b720362451c0998c41257691d4921c72a8d833237a4fbca29b95581edddd3",
+    "url": "https://unidata-nexrad-level2.s3.amazonaws.com/2013/05/20/KTLX/KTLX20130520_202058_V06.gz"
+  },
+  "KTLX20130520_203800_V06.gz": {
+    "sha256": "997bc88e7beeb486aa03a7204779c2a7b01d0cc53711ed8cf4a1bae973212412",
+    "url": "https://unidata-nexrad-level2.s3.amazonaws.com/2013/05/20/KTLX/KTLX20130520_203800_V06.gz"
+  },
+  "KTLX20130520_205459_V06.gz": {
+    "sha256": "c52d8b2975bbe16a66f1dfc428e1888beb9cab5ff75c25add247170f89093835",
+    "url": "https://unidata-nexrad-level2.s3.amazonaws.com/2013/05/20/KTLX/KTLX20130520_205459_V06.gz"
+  }
+}
